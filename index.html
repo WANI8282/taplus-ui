@@ -34,6 +34,42 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webki
 .study-section{width:78%;max-width:320px;text-align:left}.section-label{margin:1px 0 7px;font-size:11px;font-weight:700}.dialog-card{padding:11px 12px;margin-bottom:12px;border:1px solid #dce1e3;border-radius:13px;background:#fff;font-size:10px;line-height:1.6}.word-list{display:flex;gap:7px}.word-card{flex:1;padding:9px 8px;border:1px solid #dce1e3;border-radius:12px;background:linear-gradient(#fff,#fafbfb);font-size:10px;line-height:1.5}.toast{position:absolute;z-index:9;left:50%;bottom:71px;transform:translateX(-50%);padding:8px 14px;border-radius:17px;background:#282d30;color:#fff;font-size:11px;white-space:nowrap;animation:toast-in .18s ease-out}.toast.done{background:#47785e}@keyframes toast-in{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
 @media(max-height:480px){.device{width:min(92vw,80vh,430px)}}
 @media(max-width:360px){.home-view{padding-top:50px;padding-bottom:58px}.home-view .dial{width:142px;height:142px}.home-action{min-width:46px;font-size:9px}.orb{width:36px;height:36px}.view>.title,.view>.check-list,.view>.pill.bottom,.view>.destination-card,.view>.hub-menu,.view>.timeline-stats,.view>.timeline,.view>.activity-buttons,.view>.study-section,.distance,.home-actions,.content-frame,.compass-distance{width:64%}}
+@media(max-width:430px),(max-height:500px){
+  .device{width:min(92vw,78dvh,430px)}
+  .view{padding:36px 0 40px}
+  .status{top:30px;left:16%;right:16%;font-size:11px}
+  .title{min-height:22px;margin:5px 0 9px;font-size:16px}
+  .pill{min-height:39px;padding:0 12px;font-size:12px}
+  .home-view{padding:10vmin 0 11vmin}
+  .home-view .dial{width:clamp(108px,35vmin,140px);height:clamp(108px,35vmin,140px)}
+  .home-view .needle-art{width:30%;height:88%}
+  .distance{width:64%;margin-top:3px;padding:6px;font-size:11px}
+  .home-actions{width:64%;padding:6px 2px}
+  .home-action{flex:1;min-width:0;gap:3px;font-size:clamp(8px,2.6vmin,10px)}
+  .orb{width:clamp(28px,9vmin,36px);height:clamp(28px,9vmin,36px)}
+  .orb .svg{width:62%;height:62%}
+  .view>.destination-card,.view>.hub-menu,.view>.timeline-stats,.view>.timeline,.view>.activity-buttons,.view>.study-section{width:78%}
+  .destination-card{padding:14px 12px}
+  .cafe-name{font-size:19px}
+  .destination-card p{margin:6px 0;font-size:11px}
+  .hub-menu{gap:8px}
+  .hub-menu .pill{height:45px;padding-left:14px}
+  .stat{font-size:8px}
+  .event{padding:7px 7px 7px 25px;font-size:8px}
+  .event strong{font-size:9px}
+  .activity-buttons .pill{min-height:36px;font-size:9px}
+  .dialog-card,.word-card{font-size:9px}
+  .compass{width:min(56vmin,180px);height:min(56vmin,180px)}
+  .compass .needle-art{width:30%;height:90%}
+  .compass-distance{width:64%;min-height:39px;padding:9px;font-size:12px}
+  .camera-view{padding:40px 0}
+  .camera-top{width:68%}
+  .finder{inset:78px 12% 94px}
+  .camera-controls{bottom:33px;gap:15px}
+  .shutter{width:48px;height:48px}
+  .saved-content{width:78%;padding-top:12px;gap:8px}
+  .saved-content .photo-preview{width:94px;height:76px}
+}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>

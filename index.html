@@ -370,6 +370,59 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webki
  .conversation-ended .hub-menu{gap:6px}
 }
 
+
+/* Center the home composition below the shared status row and keep long pages inside the bezel. */
+.home-view{padding:94px 0 38px!important;justify-content:flex-start!important;gap:0!important}
+.home-view .home-brand{margin:auto 0 0;font-size:clamp(34px,9vmin,48px);font-weight:800;letter-spacing:.035em;color:#252a2d}
+.home-view .home-prompt{margin:4px 0 auto;color:#636b70;font-size:15px;font-weight:600}
+.home-view .dial{width:150px!important;height:150px!important;margin:auto 0 0!important}
+.home-view .distance{min-height:40px;margin:10px 0 auto!important;padding:8px 6px!important;background:transparent!important}
+.home-view .home-actions{margin:0 0 3px!important;padding:0 5px!important}
+.activity-screen{padding-top:91px!important;padding-bottom:33px!important;gap:5px}
+.activity-screen .title{margin:0!important}
+.activity-screen .timeline-stats{margin:0 0 3px!important}
+.activity-screen .stat{padding:7px 2px!important}
+.activity-screen .timeline{min-height:0}
+.activity-screen .event{margin:4px 0 6px;padding:7px 7px 7px 26px;line-height:1.25}
+.activity-screen .event strong{font-size:13px!important}
+.activity-screen .activity-buttons{margin-top:auto!important;margin-bottom:6px!important;gap:7px}
+.activity-screen .activity-buttons .pill{min-height:40px!important}
+.study-view{padding-top:91px!important;padding-bottom:32px!important;gap:5px}
+.study-view>.title{margin:0!important}
+.study-tabs{gap:5px!important}
+.study-tab{min-height:32px!important}
+.study-view .review-card{min-height:0;margin:2px 0;padding:9px;gap:8px}
+.study-view .review-line{gap:6px}
+.study-view .review-line strong{font-size:13px!important}
+.study-view .review-line small{font-size:12px!important}
+.study-view .review-line button{width:34px;height:34px}
+.study-view .vocab-card{height:clamp(105px,30vmin,126px)!important;min-height:0;margin:2px 0!important}
+.study-view .vocab-word{font-size:clamp(25px,7vmin,34px)!important}
+.study-view .pronounce{width:40px!important;height:40px!important}
+.study-view .pagination-dots{margin:0!important}
+.study-view>.pill.bottom{min-height:39px!important;margin:0 auto 5px!important}
+@media(max-width:430px){
+ .home-view{padding:85px 0 31px!important}
+ .home-view .dial{width:clamp(112px,34vmin,132px)!important;height:clamp(112px,34vmin,132px)!important}
+ .home-view .distance{min-height:34px;margin:7px 0 auto!important;padding:6px 4px!important;font-size:13px!important}
+ .home-view .home-actions{padding:0!important}
+ .home-view .orb{width:34px;height:34px}
+ .home-view .home-action{gap:2px;font-size:12px!important}
+ .activity-screen{padding-top:87px!important;padding-bottom:30px!important}
+ .activity-screen .stat{font-size:12px!important}
+ .activity-screen .event{padding:6px 6px 6px 24px;font-size:12px!important}
+ .activity-screen .event strong{font-size:13px!important}
+ .activity-screen .activity-buttons .pill{min-height:38px!important}
+ .study-view{padding-top:84px!important;padding-bottom:28px!important;gap:4px}
+ .study-tab{min-height:30px!important}
+ .study-view .vocab-card{height:clamp(98px,28vmin,112px)!important}
+ .study-view .pronounce{width:36px!important;height:36px!important}
+ .study-view>.pill.bottom{min-height:36px!important;margin-bottom:3px!important}
+ .conditions-screen .check-row{min-height:31px!important;padding:1px 2px;font-size:12px!important}
+ .conditions-screen .check-row input{width:19px!important;height:19px!important}
+ .condition-actions .pill{min-height:38px!important}
+}
+
 </style>
 </head>
 <body>

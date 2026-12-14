@@ -186,10 +186,10 @@ state.page=state.started?'home':'splash';
 const display=document.querySelector('#display');
 const device=document.querySelector('#device');
 let speechActive=false,toastTimer=0,activeRecorder=null,recordingChunks=[],recordingSession=0,latestRecordingUrl='';
-const destinations=[{name:'ABC Cafe',person:'Johnさん',distance:'350m',walk:5},{name:'中央広場',person:'Johnさん',distance:'500m',walk:7},{name:'駅',person:'Mikaさん',distance:'650m',walk:9}];
+const destinations=[{name:'ABC Cafe',person:'Johnさん',distance:'350m',walk:5},{name:'中央広場',person:'Johnさん',distance:'200m',walk:3},{name:'駅',person:'Mikaさん',distance:'650m',walk:9}];
 const people=[{name:'Johnさん',trait:'休憩中・気さくそう',ease:'高'},{name:'Mikaさん',trait:'犬好き・穏やかそう',ease:'高'},{name:'カフェの店員さん',trait:'地域に詳しそう',ease:'中'},{name:'旅行者',trait:'道に迷っている様子',ease:'高'}];
 function personForCondition(i){const base=people[i]||{name:`見つけた人${i+1}`,trait:'条件に合う特徴',ease:'中'};return {name:base.name,trait:base.trait,reason:state.conditionOptions[i]||'条件に一致',ease:base.ease}}
-const vocabulary=[['favorite','お気に入りの','ABC Cafeの会話で登場','/ˈfeɪvərɪt/'],['local','地元の','ABC Cafeの会話で登場','/ˈloʊkəl/'],['recommend','おすすめする','おすすめの場所を尋ねた会話','/ˌrekəˈmend/'],['nearby','近くの','近くのお店を尋ねた会話','/ˌnɪrˈbaɪ/'],['place','場所','ABC Cafeの会話で登場','/pleɪs/']];
+const vocabulary=[['favorite','お気に入りの','Johnさんとの会話で登場','/ˈfeɪvərɪt/'],['local','地元の','ABC Cafeの会話で登場','/ˈloʊkəl/'],['place','場所','ABC Cafeの会話で登場','/pleɪs/']];
 const topics=[
  {label:'おすすめカフェ',turns:[['What is your favorite local place?','お気に入りの地元のお店はどこですか？','ABC Cafe is great!','ABC Cafeがいいですよ！'],['Could you recommend a cafe?','おすすめのカフェを教えてくれますか？','You should try ABC Cafe.','ABC Cafeがおすすめです。']]},
  {label:'駅・バス停',turns:[['Where is the nearest station?','一番近い駅はどこですか？','The station is nearby.','駅は近くにあります。'],['Which bus goes downtown?','中心街へ行くバスはどれですか？','Take the blue bus.','青いバスに乗ってください。']]},

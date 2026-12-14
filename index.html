@@ -560,7 +560,7 @@ document.addEventListener('click',event=>{
   case'print-now':printPhoto();break;
   case'retake-photo':state.page='camera';persist();render();device.classList.add('camera-open');break;
   case'confirm-photo':go('saved');break;
-  case'print-home':device.classList.remove('printing');if(pageHistory[pageHistory.length-1]==='activity')pageHistory.pop();state.page='activity';persist();render();break;
+  case'print-home':device.classList.remove('printing');pageHistory=[];state.page='activity';persist();render();break;
   case'cancel-print':clearInterval(printTimer);device.classList.remove('printing');state.printFinished=false;state.printProgress=0;goBack();break;
   case'expand-print':state.printPreview=true;render();break;
   case'close-print-preview':state.printPreview=false;device.classList.remove('printing');render();break;
